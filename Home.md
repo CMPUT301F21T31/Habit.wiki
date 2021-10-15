@@ -1,1 +1,1 @@
-Welcome to the Habitual wiki!
+Welcome to the Habit app wiki!
