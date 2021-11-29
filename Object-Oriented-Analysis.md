@@ -8,4 +8,8 @@
 
 ## CRC Cards
 
-![Habit CRC Cards](https://user-images.githubusercontent.com/45305362/137557308-0c4d20d6-7936-425a-94ba-190492ce08f3.png)
+### Part 2
+![Initial Checkpoint CRC](https://user-images.githubusercontent.com/45305362/137557308-0c4d20d6-7936-425a-94ba-190492ce08f3.png)
+
+### Part 4
+![Final Checkpoint CRC](https://user-images.githubusercontent.com/45305362/143846514-0c2f2766-9af2-43b6-ab02-7c44986d456d.png)
