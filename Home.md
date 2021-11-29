@@ -1,1 +1,0 @@
-Wiki for our Habit tracking app. Please access info about our app and group through the links below or the sidebar.
