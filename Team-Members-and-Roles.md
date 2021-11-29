@@ -32,6 +32,20 @@
 * -splash screen animation
 * -tutorial flow (deprecated)
 ### Justin
--
--
--
+- User storyboard / UI diagrams
+- CRC cards
+- UML diagrams
+- Entity classes (User, Habit, HabitEvent)
+- Firebase authentication + Login activity
+- Firebase design and integration with entity classes, i.e. add, edit, update functionality for User, Habit, HabitEvent
+- HabitEvent frontend (UI) and backend
+- Maps functionality + interface for HabitEvents with Guo Qiaoxi
+- Camera functionality + interface for HabitEvents with Guo Qiaoxi
+- All and daily habit list activity (Main screen for app)
+- Friends activity (Displays users you follow and friends requests)
+- Backend for following/followers + request
+- Implemented swipeable list from external library
+- Manual habit reordering
+- Backend for habit visual indicator
+- Created + maintained project backlog and project board, story points, and issues
+- Documented scrum tasks/meetings
