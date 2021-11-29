@@ -21,10 +21,14 @@ Discussed Figma, class/ activities and worked on CRC
 
 #### To do:
 
+- Justin: US 01.07.01, 01.05.01, 01.08.01, 01.03.01, Database setup + Integration, Entity classes
+- Lewis + Chen: US 01.01.01, 01.02.01, 01.04.01, 01.06.01
+- Guo Qiaxo: 03.01.01, Tutorial
 - Create base code for classes, connect the program to a firebase database, everyone starts developing their assigned class/ activity.
 
 ### Week 4 (starting Oct 25):
 
+- Justin: US 02.04.01, 02.02.01, 02.01.01 --> Taking Rudy's tasks
 - Discussion about the Firebase design, interface and Habits
 - Discussion about the different testing done and more about other mid-way check point deliverables
 - More about modifying the Wiki, addressing feedback, changing UML
@@ -43,6 +47,11 @@ Discussed Figma, class/ activities and worked on CRC
 
 - Code review/starting new activities during the reading week
 
+#### To do:
+- Lewis + Chen: US 05.03,01, 05.02.01, 05.01.01
+- Justin: US 02.06.01, 02.05.01
+- Justin + Guo Qiaxo: US 02.03.01, 06.01.01, 01.09.01
+
 ### Week 7 (starting Nov 15th):
 
 - Demo of Mid way check point. Oral feedback based on demo
@@ -55,7 +64,7 @@ Discussed Figma, class/ activities and worked on CRC
 ### Week 8 (starting Nov 22nd):
 
 - Going over feedback based on Rubrics of the Half-way checkpoint and addressing concerns
-- discussion about location feature
+- Discussion about location feature
 - Discussioon about improvement in Login, adding javadocs and test cases
 
 #### To do:
