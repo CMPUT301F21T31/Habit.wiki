@@ -20,10 +20,10 @@
 -
 -
 ### Guo Qiaoxi
--camera function & map function  together with justin
--indicator animation   together with justin
--splash screen animation
--tutorial flow (deprecated)
+* -camera function & map function  together with justin
+ * -indicator animation   together with justin
+* -splash screen animation
+* -tutorial flow (deprecated)
 ### Justin
 -
 -
