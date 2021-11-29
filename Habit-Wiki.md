@@ -6,7 +6,7 @@
 - Part 2
   - [Storyboard / Interface mockup](https://github.com/CMPUT301F21T31/Habit/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
   - [CRC Cards](https://github.com/CMPUT301F21T31/Habit/wiki/Object-Oriented-Analysis#crc-cards)
-  - Product Backlog
+  - [Product Backlog](https://github.com/CMPUT301F21T31/Habit/wiki/Product-Backlog)
 - Part 3
   - Response to feedback (part 2)
   - [UML](https://github.com/CMPUT301F21T31/Habit/wiki/Object-Oriented-Analysis#uml)
