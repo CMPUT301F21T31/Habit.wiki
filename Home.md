@@ -1,1 +1,1 @@
-Welcome to the Habit app wiki!
+Wiki for our Habit tracking app.
