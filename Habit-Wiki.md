@@ -8,10 +8,10 @@
   - [CRC Cards](https://github.com/CMPUT301F21T31/Habit/wiki/Object-Oriented-Analysis#crc-cards)
   - [Product Backlog](https://github.com/CMPUT301F21T31/Habit/wiki/Product-Backlog)
 - Part 3
-  - Response to feedback (part 2)
+  - [Response to feedback (part 2)](https://github.com/CMPUT301F21T31/Habit/wiki/Response-to-Feeback#part-2-feedback-addressed-in-part-3-submisson)
   - [UML](https://github.com/CMPUT301F21T31/Habit/wiki/Object-Oriented-Analysis#uml)
 - Part 4
-  - Response to feedback (part 3)
+  - [Response to feedback (part 3)](https://github.com/CMPUT301F21T31/Habit/wiki/Response-to-Feeback#part-3-feedback-address-in-part-4-submission)
   - [Updated UML](https://github.com/CMPUT301F21T31/Habit/wiki/Object-Oriented-Analysis#uml)
   - [Updated CRC](https://github.com/CMPUT301F21T31/Habit/wiki/Object-Oriented-Analysis#crc-cards)
   - [Updated Stoyboard](https://github.com/CMPUT301F21T31/Habit/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
