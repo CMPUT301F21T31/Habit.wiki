@@ -1,6 +1,7 @@
 # Summary
 
 - [Team Members and Roles](https://github.com/CMPUT301F21T31/Habit/wiki/Team-Members-and-Roles)
+- [Scrum Notes](https://github.com/CMPUT301F21T31/Habit/wiki/Weekly-Scrum-Notes)
 - Part 1
   - [Team members list](https://github.com/CMPUT301F21T31/Habit/blob/main/doc/team.txt)
 - Part 2
